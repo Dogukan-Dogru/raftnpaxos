@@ -1,0 +1,15 @@
+C:\Users\Dodo\Source\Repos\raftnpaxos\bin\Debug\net6.0\rnp.exe
+C:\Users\Dodo\Source\Repos\raftnpaxos\bin\Debug\net6.0\rnp.deps.json
+C:\Users\Dodo\Source\Repos\raftnpaxos\bin\Debug\net6.0\rnp.runtimeconfig.json
+C:\Users\Dodo\Source\Repos\raftnpaxos\bin\Debug\net6.0\rnp.dll
+C:\Users\Dodo\Source\Repos\raftnpaxos\bin\Debug\net6.0\rnp.pdb
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.csproj.AssemblyReference.cache
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.AssemblyInfoInputs.cache
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.AssemblyInfo.cs
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.csproj.CoreCompileInputs.cache
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.dll
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\refint\rnp.dll
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.pdb
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\rnp.genruntimeconfig.cache
+C:\Users\Dodo\Source\Repos\raftnpaxos\obj\Debug\net6.0\ref\rnp.dll
