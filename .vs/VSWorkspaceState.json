@@ -1,7 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\obj"
   ],
-  "SelectedNode": "\\C:\\Users\\Dodo\\Source\\Repos\\raftnpaxos",
+  "SelectedNode": "\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
